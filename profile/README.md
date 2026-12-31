@@ -3,7 +3,7 @@
 Welcome to **Guizot Views** — a home for our web applications, interactive learning platforms, lightweight self-hosted utilities, and local-first multi-platform systems maintained by our core team.
 
 ## 🚀 What we do
-Guizot Views designs, builds, and maintains responsive, fast, and practical applications powered by **Next.js**, **React**, **Preact**, **TypeScript**, **Astro**, **Hono**, **FastAPI**, and **Flutter/Dart**. From career trackers, interactive route planners, and spaced-repetition language tools to self-hosted media/system dashboards and local-first queue systems, our goal is to deliver clean UI/UX, strong reliability, and practical digital solutions.
+Guizot Views designs, builds, and maintains responsive, fast, and practical applications powered by **Next.js**, **React**, **Preact**, **TypeScript**, **Astro**, **Rust**, **Python (FastAPI)**, and **Flutter/Dart**. From career trackers, interactive route planners, and self-hosted AI/media/system dashboards to interactive learning modules and local-first queue systems, our goal is to deliver clean UI/UX, strong reliability, and practical digital solutions.
 
 ---
 
@@ -17,13 +17,12 @@ Here are the **12 active repositories** developed by **Guizot Views**:
 |---------|-----------|-------------|-------------|------------|
 | **Job Rabbit** | **[Visit App](https://job-rabbit.vercel.app)** | **[GitHub](https://github.com/Guizot-Views/job-rabbit)** *(Private)* | Career & job application tracker to manage application statuses, interview milestones & follow-up reminders, resume/portfolio data, PDF export, and conversion analytics. | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Supabase, jsPDF |
 | **Trip Hopper** | **[Visit App](https://trip-hopper.vercel.app)** | **[GitHub](https://github.com/Guizot-Views/trip-hopper)** *(Private)* | Interactive route & destination planner for pinning anchor hotels and destinations, calculating road distances/travel times, and viewing turn-by-turn routes. | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Leaflet, OSRM, Supabase |
-| **Notes Fullstack** | — | **[GitHub](https://github.com/Guizot-Views/notes-fullstack)** *(Private)* | Full-stack notes manager with a Neo-Brutalist design aesthetic, category tagging, real-time search, and sorting. | Python (FastAPI), SQLAlchemy, SQLite, React 19, Vite |
+| **Notes Fullstack** | — | **[GitHub](https://github.com/Guizot-Views/notes-fullstack)** *(Private)* | Full-stack notes manager with a Neo-Brutalist design aesthetic, rich-text editor, category & tag organization, archiving, real-time search, and analytics. | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Python (FastAPI), SQLAlchemy, SQLite |
 
 ### 📚 Language & Interactive Learning
 
 | Project | Source Code | Description | Tech Stack |
 |---------|-------------|-------------|------------|
-| **Language Fox** | **[GitHub](https://github.com/Guizot-Views/language-fox)** *(Private)* | Multi-language vocabulary learning and retention manager powered by an active spaced-repetition loop across 5 mastery stages. | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Supabase (`@supabase/ssr`) |
 | **Deutschbuch** | **[GitHub](https://github.com/Guizot-Views/deutschbuch)** *(Private)* | Duolingo-style course viewer for a structured German A1–C1 curriculum with synced lesson content and audio generation. | Astro, TypeScript, Tailwind CSS, Marked, Python |
 | **SSL & Blockchain Learning** | **[GitHub](https://github.com/Guizot-Views/ssl-learning)** *(Private)* | Progressive hands-on learning modules covering OpenSSL CA/keypairs, `secp256k1` cryptography, digital signatures, and blockchain fundamentals with interactive local UIs. | TypeScript, Node.js, Vanilla HTML/CSS/JS, OpenSSL |
 
@@ -31,11 +30,12 @@ Here are the **12 active repositories** developed by **Guizot Views**:
 
 | Project | Source Code | Description | Tech Stack |
 |---------|-------------|-------------|------------|
-| **RPi5 Index** | **[GitHub](https://github.com/Guizot-Views/rpi5-index)** *(Private)* | Self-hosted dashboard for monitoring service statuses, active ports, and Raspberry Pi 5 system metrics. | Preact, Vite, TypeScript, Tailwind CSS, Python (`psutil`) |
-| **File Browser** | **[GitHub](https://github.com/Guizot-Views/file-browser)** *(Private)* | Lightweight web file manager and media previewer supporting text, images, audio, and archive extraction. | Preact, Vite, TypeScript, Tailwind CSS, Hono (Node.js) |
-| **Forge Studio** | **[GitHub](https://github.com/Guizot-Views/forge-studio)** *(Private)* | Unified generation studio for Image, Edge TTS Voice, and ChatGPT Web workflows. | Python (FastAPI), Preact, Vite, TypeScript, Tailwind CSS |
-| **Media Hub** | **[GitHub](https://github.com/Guizot-Views/media-hub)** *(Private)* | Unified self-hosted web app for managing torrents (Jackett/Transmission) and browsing/downloading Kshows. | Preact, Vite, TypeScript, Tailwind CSS, Hono (Node.js), Python |
-| **TJ Tracker** | **[GitHub](https://github.com/Guizot-Views/tj-tracker)** *(Private)* | Real-time fleet tracking dashboard for Transjakarta Corridor 9 connected directly to live MQTT/WebSocket feeds. | Preact, Vite, TypeScript, Tailwind CSS, Leaflet, Node.js (`ws`) |
+| **Agent Harness** | **[GitHub](https://github.com/Guizot-Views/agent-harness)** *(Private)* | Self-hosted web AI coding agent pairing a lightweight backend with a responsive browser workspace. | Preact, Vite, TypeScript, Tailwind CSS 4, Python, Rust |
+| **RPi5 Index** | **[GitHub](https://github.com/Guizot-Views/rpi5-index)** *(Private)* | Self-hosted dashboard for monitoring service statuses, active ports, and Raspberry Pi 5 system metrics. | Preact, Vite, TypeScript, Tailwind CSS, Rust |
+| **File Browser** | **[GitHub](https://github.com/Guizot-Views/file-browser)** *(Private)* | Lightweight web file manager and media previewer supporting text, images, audio, and archive extraction. | Preact, Vite, TypeScript, Tailwind CSS, Rust |
+| **Forge Studio** | **[GitHub](https://github.com/Guizot-Views/forge-studio)** *(Private)* | Unified generation studio for Image, Edge TTS Voice, and ChatGPT Web workflows. | Preact, Vite, TypeScript, Tailwind CSS, Rust, Python |
+| **Media Hub** | **[GitHub](https://github.com/Guizot-Views/media-hub)** *(Private)* | Unified self-hosted web app for managing torrents (Jackett/Transmission) and browsing/downloading Kshows. | Preact, Vite, TypeScript, Tailwind CSS, Rust, Python |
+| **TJ Tracker** | **[GitHub](https://github.com/Guizot-Views/tj-tracker)** *(Private)* | Real-time fleet tracking dashboard for Transjakarta Corridor 9 connected directly to live MQTT/WebSocket feeds. | Preact, Vite, TypeScript, Tailwind CSS, Leaflet, Rust |
 
 ### 📱 Local-First & Multi-Platform Systems
 
@@ -49,7 +49,7 @@ Here are the **12 active repositories** developed by **Guizot Views**:
 
 All projects under **Guizot Views** follow clean, standardized engineering practices:
 - **Web & UI**: [Next.js](https://nextjs.org/) (App Router), [React](https://react.dev/), [Preact](https://preactjs.com/) + [Vite](https://vite.dev/), [Astro](https://astro.build/), [TypeScript](https://www.typescriptlang.org/), and [Tailwind CSS](https://tailwindcss.com/)
-- **Backend & APIs**: [Hono](https://hono.dev/) (Node.js), [FastAPI](https://fastapi.tiangolo.com/) (Python), Next.js Route Handlers, and WebSocket/MQTT real-time services
+- **Backend & Systems**: [Rust](https://www.rust-lang.org/), [FastAPI](https://fastapi.tiangolo.com/) (Python), Next.js Route Handlers, and WebSocket/MQTT real-time services
 - **Multi-Platform & Monorepo**: [Flutter](https://flutter.dev/) & [Dart](https://dart.dev/) with shared domain contracts and embedded `shelf` HTTP/WebSocket communication
 - **Data & Persistence**: [Supabase](https://supabase.com/) (PostgreSQL + Auth + RLS), SQLite (`sqflite_common_ffi` / SQLAlchemy), and local-first storage
 
